@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Custom Excel Builds and Consulting | AeroKPI</title>
 <meta name="description" content="Fixed-scope async custom Excel builds: KPI dashboard overhaul for $500, production planning system for $750, and SPC plus supplier quality system for $1,200.">
@@ -15,7 +15,10 @@
 <meta property="og:url" content="https://aerokpi.com/services/">
 <meta property="og:image" content="https://aerokpi.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0F1F3D">
+<meta name="twitter:title" content="Custom Excel Builds and Consulting | AeroKPI">
+<meta name="twitter:description" content="Fixed-scope async consulting and custom Excel builds for plant, quality, and continuous improvement teams.">
+<meta name="twitter:image" content="https://aerokpi.com/assets/og.png">
+<meta name="theme-color" content="#0A162B">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
@@ -24,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/assets/logo-white.png" width="182" height="44" alt="AeroKPI"></a>
+    <a class="brand" href="/"><img src="/assets/img/logo-lockup.webp" width="168" height="46" alt="AeroKPI"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="/">Home</a>
@@ -45,7 +48,7 @@
       <p class="lead">Async consulting for teams that already know the review they need to run. You share the goal and a sample layout. AeroKPI returns a working prototype, then a clean workbook.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/contact/">Start a project brief</a>
-        <a class="btn btn-ghost" href="mailto:mclark@aerokpi.com">Email mclark@aerokpi.com</a>
+        <a class="btn btn-glass" href="mailto:mclark@aerokpi.com">Email mclark@aerokpi.com</a>
       </div>
     </div>
   </section>
@@ -54,43 +57,72 @@
     <div class="wrap">
       <div class="grid-3">
         <article class="card pkg">
-          <div class="meta"><span class="tag">5 business days</span><span class="price">$500</span></div>
-          <h3>KPI Dashboard &amp; Scorecard Overhaul</h3>
-          <p class="days">Custom plant or quality Excel dashboard</p>
-          <ul>
-            <li>Automated charts and RAG thresholds</li>
-            <li>Target tracking for the metrics you already review</li>
-            <li>DEMO + BLANK files, no macros</li>
-          </ul>
-          <a class="btn btn-navy" href="/contact/?package=kpi">Request this build</a>
+          <div class="card-body">
+            <div class="meta"><span class="tag">5 business days</span><span class="price">$500</span></div>
+            <h3>KPI Dashboard &amp; Scorecard Overhaul</h3>
+            <p class="days">Custom plant or quality Excel dashboard</p>
+            <ul>
+              <li>Automated charts and RAG thresholds</li>
+              <li>Target tracking for the metrics you already review</li>
+              <li>DEMO + BLANK files, no macros</li>
+            </ul>
+            <a class="btn btn-navy" href="/contact/?package=kpi">Request this build</a>
+          </div>
+        </article>
+        <article class="card pkg popular">
+          <div class="card-body">
+            <span class="tag popular-label">Most Popular</span>
+            <div class="meta"><span class="tag">7 business days</span><span class="price">$750</span></div>
+            <h3>Production Planning &amp; Scheduling System</h3>
+            <p class="days">Master Production Schedule, capacity, and line of balance</p>
+            <ul>
+              <li>Tailored to your lines, shifts, and bottlenecks</li>
+              <li>Weekly planning view your schedulers can maintain</li>
+              <li>DEMO + BLANK files, no macros</li>
+            </ul>
+            <a class="btn btn-navy" href="/contact/?package=planning">Request this build</a>
+          </div>
         </article>
         <article class="card pkg">
-          <div class="meta"><span class="tag">7 business days</span><span class="price">$750</span></div>
-          <h3>Production Planning &amp; Scheduling System</h3>
-          <p class="days">Master Production Schedule, capacity, and line of balance</p>
-          <ul>
-            <li>Tailored to your lines, shifts, and bottlenecks</li>
-            <li>Weekly planning view your schedulers can maintain</li>
-            <li>DEMO + BLANK files, no macros</li>
-          </ul>
-          <a class="btn btn-navy" href="/contact/?package=planning">Request this build</a>
-        </article>
-        <article class="card pkg">
-          <div class="meta"><span class="tag">10 business days</span><span class="price">$1,200</span></div>
-          <h3>SPC &amp; Supplier Quality System Build</h3>
-          <p class="days">Capability tracking plus supplier scorecard</p>
-          <ul>
-            <li>SPC control charts and Cpk/Ppk capability tracking</li>
-            <li>AS9100-style / ISO 9001-style supplier quality and delivery scorecard</li>
-            <li>DEMO + BLANK files, no macros</li>
-          </ul>
-          <a class="btn btn-navy" href="/contact/?package=spc">Request this build</a>
+          <div class="card-body">
+            <div class="meta"><span class="tag">10 business days</span><span class="price">$1,200</span></div>
+            <h3>SPC &amp; Supplier Quality System Build</h3>
+            <p class="days">Capability tracking plus supplier scorecard</p>
+            <ul>
+              <li>SPC control charts and Cpk/Ppk capability tracking</li>
+              <li>AS9100-style / ISO 9001-style supplier quality and delivery scorecard</li>
+              <li>DEMO + BLANK files, no macros</li>
+            </ul>
+            <a class="btn btn-navy" href="/contact/?package=spc">Request this build</a>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
   <section class="section alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Sample quality</p>
+          <h2>Dashboards built for weekly reviews</h2>
+        </div>
+        <p>Custom builds follow the same standard as the AeroKPI templates: clean inputs, readable charts, and files a plant team can maintain.</p>
+      </div>
+      <div class="sample-strip">
+        <figure>
+          <div class="frame"><img src="/assets/img/01-manufacturing-quality-kpi-scorecard.webp" width="1200" height="869" alt="Manufacturing and quality KPI scorecard sample"></div>
+          <figcaption>KPI scorecard for the monthly operations review</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="/assets/img/03-master-production-schedule-dashboard.webp" width="1200" height="960" alt="Master production schedule dashboard sample"></div>
+          <figcaption>Master Production Schedule and job-shop dashboard</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -101,14 +133,17 @@
       </div>
       <div class="steps">
         <article class="step">
+          <span class="step-num">1</span>
           <h3>Share goals and a sample layout</h3>
           <p>Send the review you need to run, the metrics or process in scope, and any current spreadsheet or report format.</p>
         </article>
         <article class="step">
+          <span class="step-num">2</span>
           <h3>Working prototype and walkthrough</h3>
           <p>You receive a working Excel prototype and a short walkthrough of the tabs, inputs, and charts.</p>
         </article>
         <article class="step">
+          <span class="step-num">3</span>
           <h3>Final delivery and one revision</h3>
           <p>After your notes, you get the final clean Excel delivery plus one revision round.</p>
         </article>
@@ -124,7 +159,7 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <h2>AeroKPI</h2>
+        <a class="brand" href="/"><img src="/assets/img/logo-lockup.webp" width="168" height="46" alt="AeroKPI"></a>
         <p>Manufacturing, quality, and Lean Excel systems for teams that need clean working files, not another messy spreadsheet.</p>
         <p>Matt Clark · <a href="mailto:mclark@aerokpi.com">mclark@aerokpi.com</a><br>General: <a href="mailto:info@aerokpi.com">info@aerokpi.com</a></p>
       </div>
