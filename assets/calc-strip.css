@@ -1,0 +1,9 @@
+/* Subtle storefront strip for existing calculator pages. Does not restyle calculator UI. */
+.ak-strip{background:#0F1F3D;color:#dbe4f3;border-bottom:3px solid #0D9488;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.ak-strip .ak-strip-inner{max-width:1080px;margin:0 auto;padding:8px 20px;display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:.86rem}
+.ak-strip p{margin:0;color:#dbe4f3}
+.ak-strip nav{display:flex;gap:8px;flex-wrap:wrap}
+.ak-strip a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 10px;font-weight:650}
+.ak-strip a:hover{background:rgba(20,184,166,.2);border-color:#14B8A6}
+.ak-strip a.ak-home{border-color:transparent;padding-left:0;font-weight:700}
+@media print{.ak-strip{display:none}}
