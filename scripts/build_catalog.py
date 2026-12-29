@@ -15,6 +15,7 @@ IMAGE_SRC = Path("/tmp/site-catalog/images")
 OUT_IMG = ROOT / "assets" / "img" / "products"
 PRODUCTS_DIR = ROOT / "products"
 GALLERY = ROOT / "data" / "gallery.json"
+RETIRED = ROOT / "data" / "retired.json"
 
 CATEGORIES = [
     ("bundles", "Bundles"),
@@ -353,6 +354,32 @@ def card_html(product: dict, lazy: bool = True, catalog: bool = True) -> str:
 </article>"""
 
 
+def retired_entries() -> list[dict]:
+    if not RETIRED.exists():
+        return []
+    return json.loads(RETIRED.read_text()).get("retired", [])
+
+
+def write_retired_redirect(slug: str) -> None:
+    dest = PRODUCTS_DIR / slug
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "index.html").write_text("""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=/products/">
+<link rel="canonical" href="https://aerokpi.com/products/">
+<title>Catalog | AeroKPI</title>
+</head>
+<body>
+<p><a href="/products/">This template is not currently listed. View the catalog.</a></p>
+</body>
+</html>
+""")
+
+
 def build() -> None:
     source = json.loads(SOURCE.read_text())
     if len(source) != 67:
@@ -361,6 +388,10 @@ def build() -> None:
     extra = [pid for pid in META if pid not in {item["id"] for item in source}]
     if missing or extra:
         raise SystemExit(f"meta mismatch missing={missing} extra={extra}")
+
+    retired = retired_entries()
+    retired_ids = {item["id"] for item in retired}
+    source = [item for item in source if item["id"] not in retired_ids]
 
     products = []
     for item in source:
@@ -418,7 +449,7 @@ def build() -> None:
     <div class="wrap">
       <p class="eyebrow">Products</p>
       <h1>The full AeroKPI catalog</h1>
-      <p class="lead">67 ready-to-use templates for manufacturing, quality, Lean, and small-business teams. Read the details here, then buy on Gumroad.</p>
+      <p class="lead">{len(products)} ready-to-use templates for manufacturing, quality, Lean, and small-business teams. Read the details here, then buy on Gumroad.</p>
     </div>
   </section>
   <section class="section">
@@ -453,7 +484,7 @@ def build() -> None:
         <input id="catalog-search" type="search" placeholder="Search templates" autocomplete="off">
         <div class="chip-row" role="group" aria-label="Filter by category">{chips}</div>
         <nav class="jump-row" aria-label="Jump to category">{jump}</nav>
-        <p class="note" id="catalog-count">Showing 67 templates</p>
+        <p class="note" id="catalog-count">Showing {len(products)} templates</p>
       </div>
       {''.join(sections)}
       <div class="actions">
@@ -467,7 +498,7 @@ def build() -> None:
     PRODUCTS_DIR.mkdir(exist_ok=True)
     (PRODUCTS_DIR / "index.html").write_text(page_shell(
         "Excel Templates for Manufacturing and Quality | AeroKPI",
-        "Browse all 67 AeroKPI templates for manufacturing, quality, Lean, and small-business teams. See covers, prices, and Gumroad buy links.",
+        f"Browse all {len(products)} AeroKPI templates for manufacturing, quality, Lean, and small-business teams. See covers, prices, and Gumroad buy links.",
         "https://aerokpi.com/products/",
         "https://aerokpi.com/assets/og.png",
         index_body,
@@ -543,6 +574,15 @@ def build() -> None:
         lines.append(f'  <url><loc>{loc}</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>')
     lines.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n")
+
+    for item in retired:
+        write_retired_redirect(item["slug"])
+        for folder, pattern in (
+            (ROOT / "assets" / "img" / "products", f"{item['id']}*"),
+            (ROOT / "assets" / "img" / "gallery", f"{item['id']}-*"),
+        ):
+            for path in folder.glob(pattern):
+                path.unlink()
 
     (ROOT / "data" / "products.json").write_text(json.dumps(products, indent=2) + "\n")
     print(f"built {len(products)} products")

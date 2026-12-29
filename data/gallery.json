@@ -1834,32 +1834,6 @@
     ]
   },
   {
-    "id": "fyeynz",
-    "images": [
-      {
-        "id": "fyeynz-01",
-        "src": "/assets/img/gallery/fyeynz-01.webp",
-        "thumb": "/assets/img/gallery/fyeynz-01-thumb.webp",
-        "width": 1024,
-        "height": 1024,
-        "alt": "5S SOP cover titled 5S Standard Operating Procedures, with procedure page previews."
-      }
-    ]
-  },
-  {
-    "id": "fkecu",
-    "images": [
-      {
-        "id": "fkecu-01",
-        "src": "/assets/img/gallery/fkecu-01.webp",
-        "thumb": "/assets/img/gallery/fkecu-01-thumb.webp",
-        "width": 1024,
-        "height": 1024,
-        "alt": "5S red tag cover showing red tag forms and a tag log."
-      }
-    ]
-  },
-  {
     "id": "iqyzvp",
     "images": [
       {
@@ -1886,32 +1860,6 @@
     ]
   },
   {
-    "id": "mgmqp",
-    "images": [
-      {
-        "id": "mgmqp-01",
-        "src": "/assets/img/gallery/mgmqp-01.webp",
-        "thumb": "/assets/img/gallery/mgmqp-01-thumb.webp",
-        "width": 1024,
-        "height": 1536,
-        "alt": "5 Whys root cause tool cover showing Why 1 through Why 5."
-      }
-    ]
-  },
-  {
-    "id": "blsdxw",
-    "images": [
-      {
-        "id": "blsdxw-01",
-        "src": "/assets/img/gallery/blsdxw-01.webp",
-        "thumb": "/assets/img/gallery/blsdxw-01-thumb.webp",
-        "width": 1024,
-        "height": 1024,
-        "alt": "A3 Problem Solving Template cover with a laptop showing an A3 layout, charts, and countermeasure sections."
-      }
-    ]
-  },
-  {
     "id": "ohgdd",
     "images": [
       {
@@ -1921,19 +1869,6 @@
         "width": 1400,
         "height": 933,
         "alt": "Fishbone Analysis Template cover with a cause-and-effect diagram on a laptop."
-      }
-    ]
-  },
-  {
-    "id": "smgaao",
-    "images": [
-      {
-        "id": "smgaao-01",
-        "src": "/assets/img/gallery/smgaao-01.webp",
-        "thumb": "/assets/img/gallery/smgaao-01-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "Daily Visual Tracking Tool cover showing a huddle board with charts."
       }
     ]
   },
@@ -2000,87 +1935,6 @@
         "width": 1400,
         "height": 781,
         "alt": "Process quality charts showing PPM, histogram, and capability figures."
-      }
-    ]
-  },
-  {
-    "id": "kanqk",
-    "images": [
-      {
-        "id": "kanqk-01",
-        "src": "/assets/img/gallery/kanqk-01.webp",
-        "thumb": "/assets/img/gallery/kanqk-01-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "Production Schedule Tracker cover for line of balance and WIP, with a laptop preview."
-      }
-    ]
-  },
-  {
-    "id": "hffbk",
-    "images": [
-      {
-        "id": "hffbk-01",
-        "src": "/assets/img/gallery/hffbk-01.webp",
-        "thumb": "/assets/img/gallery/hffbk-01-thumb.webp",
-        "width": 1400,
-        "height": 941,
-        "alt": "Service Business CRM and Operations Tracker cover with laptop and phone previews."
-      }
-    ]
-  },
-  {
-    "id": "mfftu",
-    "images": [
-      {
-        "id": "mfftu-01",
-        "src": "/assets/img/gallery/mfftu-01.webp",
-        "thumb": "/assets/img/gallery/mfftu-01-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "Resource Capacity Planner cover showing workload tracking on laptop, tablet, and phone."
-      }
-    ]
-  },
-  {
-    "id": "pmigbh",
-    "images": [
-      {
-        "id": "pmigbh-01",
-        "src": "/assets/img/gallery/pmigbh-01.webp",
-        "thumb": "/assets/img/gallery/pmigbh-01-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "Team KPI Dashboard cover with laptop and phone goal tracking previews."
-      },
-      {
-        "id": "pmigbh-02",
-        "src": "/assets/img/gallery/pmigbh-02.webp",
-        "thumb": "/assets/img/gallery/pmigbh-02-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "Team KPI Dashboard cover showing an OKR tracker spreadsheet on laptop and phone."
-      },
-      {
-        "id": "pmigbh-03",
-        "src": "/assets/img/gallery/pmigbh-03.webp",
-        "thumb": "/assets/img/gallery/pmigbh-03-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "How It Works screen for the Team KPI Dashboard with three setup steps."
-      }
-    ]
-  },
-  {
-    "id": "ypuwha",
-    "images": [
-      {
-        "id": "ypuwha-01",
-        "src": "/assets/img/gallery/ypuwha-01.webp",
-        "thumb": "/assets/img/gallery/ypuwha-01-thumb.webp",
-        "width": 1400,
-        "height": 933,
-        "alt": "CEO Dashboard Excel Template cover with finance and KPI dashboard previews."
       }
     ]
   },

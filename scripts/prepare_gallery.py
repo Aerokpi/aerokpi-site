@@ -10,6 +10,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data" / "gallery-source.json"
 ALTS = ROOT / "data" / "gallery-alts.json"
+RETIRED = ROOT / "data" / "retired.json"
 IMAGE_SRC = Path("/tmp/gallery-src/gallery")
 OUT = ROOT / "assets" / "img" / "gallery"
 
@@ -24,6 +25,10 @@ def fit(im: Image.Image, max_w: int) -> Image.Image:
 def main() -> None:
     source = json.loads(SOURCE.read_text())
     alts = json.loads(ALTS.read_text())
+    retired = set()
+    if RETIRED.exists():
+        retired = {item["id"] for item in json.loads(RETIRED.read_text()).get("retired", [])}
+    source = [product for product in source if product["id"] not in retired]
     OUT.mkdir(parents=True, exist_ok=True)
     out = []
     for product in source:
