@@ -1,5 +1,164 @@
 [
   {
+    "id": "pqychs",
+    "images": [
+      {
+        "id": "pqychs-01",
+        "src": "/assets/img/gallery/pqychs-01.webp",
+        "thumb": "/assets/img/gallery/pqychs-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Department and Team KPI Scorecard cover showing a 96% overall weighted score, department scores, and a twelve-week KPI performance map."
+      },
+      {
+        "id": "pqychs-02",
+        "src": "/assets/img/gallery/pqychs-02.webp",
+        "thumb": "/assets/img/gallery/pqychs-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Scorecard dashboard with overall and department scores, week and department filters, a twelve-week performance map, and selected-week priorities."
+      },
+      {
+        "id": "pqychs-03",
+        "src": "/assets/img/gallery/pqychs-03.webp",
+        "thumb": "/assets/img/gallery/pqychs-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Weekly Results sheet with twelve weeks of KPI readings, above KPI Definitions listing department, unit, direction, target, and weight."
+      },
+      {
+        "id": "pqychs-04",
+        "src": "/assets/img/gallery/pqychs-04.webp",
+        "thumb": "/assets/img/gallery/pqychs-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Team Summary sheet comparing department scores across twelve weeks with a trend chart, above an Actions list with owners, due dates, and status."
+      },
+      {
+        "id": "pqychs-05",
+        "src": "/assets/img/gallery/pqychs-05.webp",
+        "thumb": "/assets/img/gallery/pqychs-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK scorecard workbooks, workbook tabs, and a four-step how-it-works sequence."
+      },
+      {
+        "id": "pqychs-06",
+        "src": "/assets/img/gallery/pqychs-06.webp",
+        "thumb": "/assets/img/gallery/pqychs-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited dashboard screenshot showing department scores, the twelve-week KPI history map, and selected-week priorities for fictional demo data."
+      }
+    ]
+  },
+  {
+    "id": "rqefb",
+    "images": [
+      {
+        "id": "rqefb-01",
+        "src": "/assets/img/gallery/rqefb-01.webp",
+        "thumb": "/assets/img/gallery/rqefb-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Attribute Control Chart and Defect Tracker cover showing a p chart, defect distribution, and latest control signals."
+      },
+      {
+        "id": "rqefb-02",
+        "src": "/assets/img/gallery/rqefb-02.webp",
+        "thumb": "/assets/img/gallery/rqefb-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Attribute control chart dashboard with inspection totals, a p chart and limits, defect distribution, and the latest control signals."
+      },
+      {
+        "id": "rqefb-03",
+        "src": "/assets/img/gallery/rqefb-03.webp",
+        "thumb": "/assets/img/gallery/rqefb-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Inspection Log with units inspected and nonconforming units, above Defect Counts by category for each inspection."
+      },
+      {
+        "id": "rqefb-04",
+        "src": "/assets/img/gallery/rqefb-04.webp",
+        "thumb": "/assets/img/gallery/rqefb-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Process Summary comparing inspections and defect rates, with chart guidance and a defect Pareto, above Signal Actions for follow-up."
+      },
+      {
+        "id": "rqefb-05",
+        "src": "/assets/img/gallery/rqefb-05.webp",
+        "thumb": "/assets/img/gallery/rqefb-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK attribute chart workbooks, workbook tabs, and a four-step how-it-works sequence."
+      },
+      {
+        "id": "rqefb-06",
+        "src": "/assets/img/gallery/rqefb-06.webp",
+        "thumb": "/assets/img/gallery/rqefb-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited dashboard screenshot of the p chart, defect distribution, and latest control signals for fictional demo data."
+      }
+    ]
+  },
+  {
+    "id": "hmezc",
+    "images": [
+      {
+        "id": "hmezc-01",
+        "src": "/assets/img/gallery/hmezc-01.webp",
+        "thumb": "/assets/img/gallery/hmezc-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Purchase Order and Receiving Tracker cover showing open order value, late lines, on-time completions, a delivery calendar, and a receiving queue."
+      },
+      {
+        "id": "hmezc-02",
+        "src": "/assets/img/gallery/hmezc-02.webp",
+        "thumb": "/assets/img/gallery/hmezc-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Receiving dashboard with open order value, a supplier filter, outstanding order value by promised-date window, and a receiving queue."
+      },
+      {
+        "id": "hmezc-03",
+        "src": "/assets/img/gallery/hmezc-03.webp",
+        "thumb": "/assets/img/gallery/hmezc-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Purchase Orders sheet with promised dates, quantities, and status, above Receipts recording accepted and rejected quantities."
+      },
+      {
+        "id": "hmezc-04",
+        "src": "/assets/img/gallery/hmezc-04.webp",
+        "thumb": "/assets/img/gallery/hmezc-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Supplier Summary with order values and a chart of outstanding and accepted value, above PO Detail for one order line and its receipts."
+      },
+      {
+        "id": "hmezc-05",
+        "src": "/assets/img/gallery/hmezc-05.webp",
+        "thumb": "/assets/img/gallery/hmezc-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK purchase order workbooks, workbook tabs, and a four-step how-it-works sequence."
+      },
+      {
+        "id": "hmezc-06",
+        "src": "/assets/img/gallery/hmezc-06.webp",
+        "thumb": "/assets/img/gallery/hmezc-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited dashboard screenshot of open orders, the delivery calendar, and the receiving queue for fictional demo data."
+      }
+    ]
+  },
+  {
     "id": "vxmvpm",
     "images": [
       {

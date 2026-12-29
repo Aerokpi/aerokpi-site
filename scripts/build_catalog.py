@@ -98,6 +98,9 @@ META = {
     "ypuwha": ("ceo-dashboard", "CEO Dashboard", "business", "Executive KPI dashboard covering finance, operations, and team tracking for a small business owner."),
     "vwdus": ("goal-tracker", "Goal Tracker", "business", "Personal milestone and goal dashboard with monthly planning and progress tracking."),
     "qqfjwy": ("project-management-dashboard", "Project Management Dashboard", "business", "Task tracker with budget, timeline, overdue items, and a simple project dashboard."),
+    "pqychs": ("department-team-performance-scorecard", "Department & Team Performance Scorecard", "quality", "Weekly review for up to six departments, with weighted KPI scores, a twelve-week performance map, and follow-up actions."),
+    "rqefb": ("attribute-control-chart-defect-tracker", "Attribute Control Chart & Defect Tracker", "quality", "Log inspections and defect counts, then review p, np, c, or u charts and follow up on control signals."),
+    "hmezc": ("manufacturing-purchase-order-receiving-tracker", "Manufacturing Purchase Order & Receiving Tracker", "supplier", "Log purchase order lines and receipts, separate accepted from rejected quantities, and review outstanding orders by supplier."),
 }
 
 REQUIRED_SLUGS = {
@@ -382,8 +385,8 @@ def write_retired_redirect(slug: str) -> None:
 
 def build() -> None:
     source = json.loads(SOURCE.read_text())
-    if len(source) != 67:
-        raise SystemExit(f"expected 67 listings, found {len(source)}")
+    if len(source) != 70:
+        raise SystemExit(f"expected 70 listings, found {len(source)}")
     missing = [item["id"] for item in source if item["id"] not in META]
     extra = [pid for pid in META if pid not in {item["id"] for item in source}]
     if missing or extra:

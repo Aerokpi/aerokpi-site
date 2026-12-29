@@ -1,5 +1,74 @@
 [
   {
+    "id": "pqychs",
+    "slug": "department-team-performance-scorecard",
+    "name": "Department & Team Performance Scorecard",
+    "category": "quality",
+    "category_label": "Quality & Capability",
+    "blurb": "Weekly review for up to six departments, with weighted KPI scores, a twelve-week performance map, and follow-up actions.",
+    "price": 19.99,
+    "price_label": "$19.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/team-performance-scorecard",
+    "live_title": "Department & Team Performance Scorecard \u2013 Excel & Google Sheets",
+    "image": "/assets/img/products/pqychs.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/pqychs-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, navigation and colour key",
+      "Dashboard \u2013 weekly and department view",
+      "KPI Definitions \u2013 up to 12 KPIs with targets and weights",
+      "Weekly Results \u2013 one reading per KPI for each of 12 weeks",
+      "Team Summary \u2013 department comparison across 12 weeks with a trend chart",
+      "Actions \u2013 up to 50 improvement actions with owners, due dates and status"
+    ],
+    "description": "Run a consistent weekly review across up to six departments. This scorecard puts each department's results, weighted performance and follow-up actions in one workbook, so the meeting starts from the same numbers. Define each KPI with its own unit, direction, target and weight. Score measures where higher is better and measures where lower is better. Enter one reading per KPI each week; leave missing readings blank and they are excluded from the weighted score. WHAT YOU SEE ON THE DASHBOARD \u2022 Overall weighted score and a score panel for each department, with change from the previous week \u2022 Twelve-week colour-coded performance map \u2022 Week and department selectors \u2022 Selected-week priorities, lowest scores first \u2022 Counts of KPIs on target, missing readings and overdue actions WHAT'S INSIDE \u2022 Start Here \u2013 quick start, navigation and colour key \u2022 Dashboard \u2013 weekly and department view \u2022 KPI Definitions \u2013 up to 12 KPIs with targets and weights \u2022 Weekly Results \u2013 one reading per KPI for each of 12 weeks \u2022 Team Summary \u2013 department comparison across 12 weeks with a trend chart \u2022 Actions \u2013 up to 50 improvement actions with owners, due dates and status \u2022 Settings \u2013 first week, watch threshold, reporting date and up to six departments A review and planning aid. Each KPI score is capped at 100%, and totals depend on the readings you enter. FILES (one ZIP download) \u2022 DEMO workbook with fictional sample data \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import), but sheet protection is not carried over. No macros, no add-ins. Dashboard tabs are protected without a password so formulas don't get typed over. Digital download \u2013 no physical item ships. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real screenshots of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
+    "id": "rqefb",
+    "slug": "attribute-control-chart-defect-tracker",
+    "name": "Attribute Control Chart & Defect Tracker",
+    "category": "quality",
+    "category_label": "Quality & Capability",
+    "blurb": "Log inspections and defect counts, then review p, np, c, or u charts and follow up on control signals.",
+    "price": 19.99,
+    "price_label": "$19.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/attribute-control-chart",
+    "live_title": "Attribute Control Chart & Defect Tracker \u2013 Excel & Google Sheets",
+    "image": "/assets/img/products/rqefb.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/rqefb-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, navigation and colour key",
+      "Dashboard \u2013 selected control chart and signals",
+      "Inspection Log \u2013 up to 60 inspections",
+      "Defect Counts \u2013 defects in up to six categories for each inspection",
+      "Process Summary \u2013 process comparison, defect Pareto chart and chart selection guidance",
+      "Signal Actions \u2013 up to 50 follow-up actions with status"
+    ],
+    "description": "See when a process shifts and which defect categories account for most of the problem. Record each inspection once, then choose the p, np, c or u chart that fits the data and assign follow-up to the signals that need investigation. Log up to 60 inspections across up to six processes. Count nonconforming units separately from defects, and classify defects into up to six categories. Set a baseline end date to fix the limits, or leave it blank to use all included inspections through the reporting date. WHAT YOU SEE ON THE DASHBOARD \u2022 Units inspected, nonconforming percentage, defects per unit and number of control signals \u2022 Control chart with center line and upper and lower limits \u2022 Chart-type and process selectors \u2022 Defect distribution by category \u2022 Latest control signals and baseline details WHAT'S INSIDE \u2022 Start Here \u2013 quick start, navigation and colour key \u2022 Dashboard \u2013 selected control chart and signals \u2022 Inspection Log \u2013 up to 60 inspections \u2022 Defect Counts \u2013 defects in up to six categories for each inspection \u2022 Process Summary \u2013 process comparison, defect Pareto chart and chart selection guidance \u2022 Signal Actions \u2013 up to 50 follow-up actions with status \u2022 Settings \u2013 baseline, run-signal length, target, processes and defect categories A statistical monitoring aid for AS9100-style or ISO 9001-style quality records. Control limits are not specification limits, and this workbook does not replace your approved inspection requirements. The np and c charts are for constant sample sizes; the Dashboard warns when sample sizes differ. FILES (one ZIP download) \u2022 DEMO workbook with fictional sample data \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import), but sheet protection is not carried over. No macros, no add-ins. Dashboard tabs are protected without a password so formulas don't get typed over. Digital download \u2013 no physical item ships. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real screenshots of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
+    "id": "hmezc",
+    "slug": "manufacturing-purchase-order-receiving-tracker",
+    "name": "Manufacturing Purchase Order & Receiving Tracker",
+    "category": "supplier",
+    "category_label": "Supplier Quality",
+    "blurb": "Log purchase order lines and receipts, separate accepted from rejected quantities, and review outstanding orders by supplier.",
+    "price": 17.99,
+    "price_label": "$17.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/purchase-order-tracker",
+    "live_title": "Manufacturing Purchase Order & Receiving Tracker \u2013 Excel & Google Sheets",
+    "image": "/assets/img/products/hmezc.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/hmezc-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, navigation and colour key",
+      "Dashboard \u2013 supplier filter and outstanding deliveries",
+      "Purchase Orders \u2013 up to 100 order lines with quantities, values and status",
+      "Receipts \u2013 up to 150 full or partial receipts with accepted and rejected quantities",
+      "Supplier Summary \u2013 order values, outstanding commitments, late lines and on-time delivery, with a chart",
+      "PO Detail \u2013 one selected order line and its first ten valid receipts"
+    ],
+    "description": "Keep purchasing and receiving aligned with a line-by-line record of every order. Log each delivery against its order line, separate accepted from rejected quantities, and review outstanding commitments and on-time delivery by supplier. Enter up to 100 purchase order lines for up to six suppliers and up to 150 receipts. Only accepted quantities reduce the remaining balance. The workbook flags late, partially received and soon-due lines, and lets you cancel a line while keeping its history. WHAT YOU SEE ON THE DASHBOARD \u2022 Outstanding order value by supplier and promised-date window \u2022 Open order value, open order lines and late order lines \u2022 Supplier filter \u2022 Queue of orders still waiting to be received \u2022 On-time completion results WHAT'S INSIDE \u2022 Start Here \u2013 quick start, navigation and colour key \u2022 Dashboard \u2013 supplier filter and outstanding deliveries \u2022 Purchase Orders \u2013 up to 100 order lines with quantities, values and status \u2022 Receipts \u2013 up to 150 full or partial receipts with accepted and rejected quantities \u2022 Supplier Summary \u2013 order values, outstanding commitments, late lines and on-time delivery, with a chart \u2022 PO Detail \u2013 one selected order line and its first ten valid receipts \u2022 Settings \u2013 reporting date, due-soon window, on-time target and up to six suppliers A purchasing record and planning aid. It does not send orders, make payments or connect to accounting systems. The on-time rate uses completed lines only. FILES (one ZIP download) \u2022 DEMO workbook with fictional sample data \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import), but sheet protection is not carried over. No macros, no add-ins. Dashboard tabs are protected without a password so formulas don't get typed over. Digital download \u2013 no physical item ships. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real screenshots of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
     "id": "vxmvpm",
     "slug": "operations-quality-systems-bundle",
     "name": "Operations & Quality Systems Bundle",
