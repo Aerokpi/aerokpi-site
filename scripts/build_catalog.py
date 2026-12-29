@@ -14,6 +14,7 @@ SOURCE = ROOT / "data" / "catalog-source.json"
 IMAGE_SRC = Path("/tmp/site-catalog/images")
 OUT_IMG = ROOT / "assets" / "img" / "products"
 PRODUCTS_DIR = ROOT / "products"
+GALLERY = ROOT / "data" / "gallery.json"
 
 CATEGORIES = [
     ("bundles", "Bundles"),
@@ -295,6 +296,45 @@ def optimize_images(product_id: str) -> tuple[str, str]:
     return f"/assets/img/products/{product_id}.webp", f"https://aerokpi.com/assets/img/products/{product_id}-og.jpg"
 
 
+def gallery_html(product: dict, gallery: dict) -> str:
+    images = gallery.get(product["id"], [])
+    if not images:
+        return f'<figure class="frame product-cover"><img src="{esc(product["image"])}" width="1000" height="1000" alt="{esc(product["name"])} cover"></figure>'
+    first = images[0]
+    figures = []
+    thumbs = []
+    for i, image in enumerate(images):
+        lazy = "" if i == 0 else ' loading="lazy"'
+        figures.append(
+            f'<figure class="gallery-slide{" is-active" if i == 0 else ""}" id="gallery-{esc(product["id"])}-{i+1}">'
+            f'<a class="gallery-open" href="{esc(image["src"])}">'
+            f'<img src="{esc(image["src"])}" width="{image["width"]}" height="{image["height"]}" alt="{esc(image["alt"])}"{lazy}>'
+            f"</a></figure>"
+        )
+        if len(images) > 1:
+            thumbs.append(
+                f'<li><a class="gallery-thumb{" is-active" if i == 0 else ""}" href="#gallery-{esc(product["id"])}-{i+1}" data-index="{i}">'
+                f'<img src="{esc(image["thumb"])}" width="280" height="{max(1, round(280 * image["height"] / image["width"]))}" alt="" loading="lazy">'
+                f'<span class="sr">Show image {i+1}: {esc(image["alt"])}</span></a></li>'
+            )
+    controls = ""
+    thumb_list = ""
+    if len(images) > 1:
+        controls = (
+            '<div class="gallery-controls">'
+            '<button type="button" class="gallery-prev" aria-label="Previous image">Previous</button>'
+            f'<p class="gallery-status" aria-live="polite">1 / {len(images)}</p>'
+            '<button type="button" class="gallery-next" aria-label="Next image">Next</button>'
+            "</div>"
+        )
+        thumb_list = f'<ul class="gallery-thumbs">{"".join(thumbs)}</ul>'
+    return (
+        f'<div class="gallery{" gallery-single" if len(images) == 1 else ""}" data-gallery>'
+        f'<div class="gallery-stage">{"".join(figures)}</div>'
+        f"{controls}{thumb_list}</div>"
+    )
+
+
 def card_html(product: dict, lazy: bool = True, catalog: bool = True) -> str:
     loading = ' loading="lazy"' if lazy else ""
     klass = "card catalog-card" if catalog else "card"
@@ -434,6 +474,10 @@ def build() -> None:
         '<script src="/assets/js/catalog.js"></script>',
     ))
 
+    gallery = {}
+    if GALLERY.exists():
+        gallery = {item["id"]: item["images"] for item in json.loads(GALLERY.read_text())}
+
     for product in products:
         related = [p for p in products if p["category"] == product["category"] and p["id"] != product["id"]][:4]
         related_html = "\n".join(card_html(p, lazy=True) for p in related)
@@ -448,7 +492,7 @@ def build() -> None:
   </section>
   <section class="section">
     <div class="wrap product-detail">
-      <figure class="frame product-cover"><img src="{esc(product['image'])}" width="1000" height="1000" alt="{esc(product['name'])} cover"></figure>
+      {gallery_html(product, gallery)}
       <div class="product-buy card plain">
         <p class="price product-price">{esc(product['price_label'])}</p>
         <p>{esc(product['blurb'])}</p>
@@ -478,7 +522,7 @@ def build() -> None:
         dest.mkdir(parents=True, exist_ok=True)
         title = f"{product['name']} | AeroKPI"
         desc = f"{product['blurb']} {product['price_label']} from AeroKPI."
-        (dest / "index.html").write_text(page_shell(title, desc, f"https://aerokpi.com/products/{product['slug']}/", product["og_image"], body, '<script src="/assets/js/catalog.js"></script>'))
+        (dest / "index.html").write_text(page_shell(title, desc, f"https://aerokpi.com/products/{product['slug']}/", product["og_image"], body, '<script src="/assets/js/catalog.js"></script>\n<script src="/assets/js/gallery.js"></script>'))
 
     # sitemap
     urls = [
