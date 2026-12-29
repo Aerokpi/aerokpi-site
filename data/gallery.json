@@ -17,6 +17,30 @@
         "width": 1400,
         "height": 788,
         "alt": "What's included panel listing the four bundle systems and the files in the download."
+      },
+      {
+        "id": "vxmvpm-x01",
+        "src": "/assets/img/gallery/vxmvpm-x01.webp",
+        "thumb": "/assets/img/gallery/vxmvpm-x01-thumb.webp",
+        "width": 1400,
+        "height": 677,
+        "alt": "Master Production Schedule Items sheet listing stock on hand, safety stock, lot size, lead time, work center and hours per unit."
+      },
+      {
+        "id": "vxmvpm-x02",
+        "src": "/assets/img/gallery/vxmvpm-x02.webp",
+        "thumb": "/assets/img/gallery/vxmvpm-x02-thumb.webp",
+        "width": 1400,
+        "height": 447,
+        "alt": "Supplier Quality & Delivery Scorecard monthly data entry sheet showing January deliveries, rejected quantities, acceptance rates and on-time delivery for demo suppliers."
+      },
+      {
+        "id": "vxmvpm-x03",
+        "src": "/assets/img/gallery/vxmvpm-x03.webp",
+        "thumb": "/assets/img/gallery/vxmvpm-x03-thumb.webp",
+        "width": 1400,
+        "height": 419,
+        "alt": "SPC Control Chart & Cpk workbook showing process capability results, including Cp, Cpk, Pp and Ppk, and the stability verdict."
       }
     ]
   },
@@ -584,6 +608,38 @@
         "width": 1280,
         "height": 720,
         "alt": "A3 plus CAPA Problem Solver cover showing a one-page A3 layout and fishbone preview."
+      },
+      {
+        "id": "lnfmqj-x01",
+        "src": "/assets/img/gallery/lnfmqj-x01.webp",
+        "thumb": "/assets/img/gallery/lnfmqj-x01-thumb.webp",
+        "width": 1400,
+        "height": 1117,
+        "alt": "Version 2 A3 Report showing the background, current problem, target condition, 5 Whys and root causes."
+      },
+      {
+        "id": "lnfmqj-x02",
+        "src": "/assets/img/gallery/lnfmqj-x02.webp",
+        "thumb": "/assets/img/gallery/lnfmqj-x02-thumb.webp",
+        "width": 1400,
+        "height": 798,
+        "alt": "Version 2 Countermeasures & Action Plan linking each countermeasure to a root cause, with action type and responsible role."
+      },
+      {
+        "id": "lnfmqj-x03",
+        "src": "/assets/img/gallery/lnfmqj-x03.webp",
+        "thumb": "/assets/img/gallery/lnfmqj-x03-thumb.webp",
+        "width": 1400,
+        "height": 681,
+        "alt": "Version 2 Follow-up & Effectiveness sheet showing before-and-after measurements, a comparison chart and the effectiveness verdict."
+      },
+      {
+        "id": "lnfmqj-x04",
+        "src": "/assets/img/gallery/lnfmqj-x04.webp",
+        "thumb": "/assets/img/gallery/lnfmqj-x04-thumb.webp",
+        "width": 1400,
+        "height": 737,
+        "alt": "Version 2 list of possible causes with categories, evidence or checks, and confirmation results."
       }
     ]
   },
@@ -944,6 +1000,30 @@
         "width": 1400,
         "height": 1400,
         "alt": "Free Cpk calculator cover showing capability results, a histogram, and a run chart."
+      },
+      {
+        "id": "bghyf-x01",
+        "src": "/assets/img/gallery/bghyf-x01.webp",
+        "thumb": "/assets/img/gallery/bghyf-x01-thumb.webp",
+        "width": 1400,
+        "height": 466,
+        "alt": "Cpk Quick Check inputs and results showing specification limits, summary statistics, capability indices and a Marginal verdict."
+      },
+      {
+        "id": "bghyf-x02",
+        "src": "/assets/img/gallery/bghyf-x02.webp",
+        "thumb": "/assets/img/gallery/bghyf-x02-thumb.webp",
+        "width": 637,
+        "height": 763,
+        "alt": "Cpk Quick Check Data sheet showing sample measurements in time order and their calculated moving ranges."
+      },
+      {
+        "id": "bghyf-x03",
+        "src": "/assets/img/gallery/bghyf-x03.webp",
+        "thumb": "/assets/img/gallery/bghyf-x03-thumb.webp",
+        "width": 1400,
+        "height": 730,
+        "alt": "Cpk Quick Check Start Here sheet explaining how to use the workbook and what each tab contains."
       }
     ]
   },
@@ -1843,6 +1923,22 @@
         "width": 1400,
         "height": 933,
         "alt": "Internal Audit Schedule AS9100D cover marked SAMPLE, with a checklist preview."
+      },
+      {
+        "id": "iqyzvp-x01",
+        "src": "/assets/img/gallery/iqyzvp-x01.webp",
+        "thumb": "/assets/img/gallery/iqyzvp-x01-thumb.webp",
+        "width": 1400,
+        "height": 358,
+        "alt": "Sample internal audit schedule showing audit dates, audit numbers, clauses 4 through 6.3, the scheduled auditor and nonconformance tracking."
+      },
+      {
+        "id": "iqyzvp-x02",
+        "src": "/assets/img/gallery/iqyzvp-x02.webp",
+        "thumb": "/assets/img/gallery/iqyzvp-x02-thumb.webp",
+        "width": 1400,
+        "height": 461,
+        "alt": "Blank internal audit schedule prefilled with clauses 4 through 8.1 and empty columns for dates, audit numbers, auditors and nonconformances."
       }
     ]
   },
