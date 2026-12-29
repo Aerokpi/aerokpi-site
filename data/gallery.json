@@ -1952,22 +1952,6 @@
         "width": 1024,
         "height": 1536,
         "alt": "Training Matrix Excel Template cover for AS9100 and ISO, with a matrix preview."
-      },
-      {
-        "id": "hcjkv-x01",
-        "src": "/assets/img/gallery/hcjkv-x01.webp",
-        "thumb": "/assets/img/gallery/hcjkv-x01-thumb.webp",
-        "width": 1400,
-        "height": 842,
-        "alt": "Sample training matrix listing employees, job titles and training dates for seven documents, with expired training highlighted in red."
-      },
-      {
-        "id": "hcjkv-x02",
-        "src": "/assets/img/gallery/hcjkv-x02.webp",
-        "thumb": "/assets/img/gallery/hcjkv-x02-thumb.webp",
-        "width": 1400,
-        "height": 689,
-        "alt": "Editable Training Matrix sheet with employee, title, start date and training columns, including a Safety Training example for the placeholder John Smith."
       }
     ]
   },
