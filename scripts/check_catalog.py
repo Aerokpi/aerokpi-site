@@ -11,7 +11,10 @@ from urllib.parse import urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "http://127.0.0.1:8080"
-SOURCE = json.loads((ROOT / "data" / "catalog-source.json").read_text())
+SOURCE_ALL = json.loads((ROOT / "data" / "catalog-source.json").read_text())
+RETIRED = json.loads((ROOT / "data" / "retired.json").read_text()).get("retired", [])
+RETIRED_IDS = {item["id"] for item in RETIRED}
+SOURCE = [item for item in SOURCE_ALL if item["id"] not in RETIRED_IDS]
 PRODUCTS = json.loads((ROOT / "data" / "products.json").read_text())
 
 REQUIRED = {
@@ -43,13 +46,13 @@ def price_label(price: float) -> str:
 
 def main() -> None:
     errors = []
-    if len(SOURCE) != 67 or len(PRODUCTS) != 67:
+    if len(SOURCE) != 57 or len(PRODUCTS) != 57:
         errors.append(f"counts source={len(SOURCE)} products={len(PRODUCTS)}")
 
     by_id = {p["id"]: p for p in PRODUCTS}
     index = fetch("/products/")
     cards = re.findall(r'class="card catalog-card" data-id="([^"]+)"', index)
-    if len(cards) != 67 or len(set(cards)) != 67:
+    if len(cards) != 57 or len(set(cards)) != 57:
         errors.append(f"index catalog cards {len(cards)} unique {len(set(cards))}")
 
     for item in SOURCE:
@@ -116,7 +119,9 @@ def main() -> None:
 
     gallery = json.loads((ROOT / "data" / "gallery.json").read_text())
     source_gallery = json.loads((ROOT / "data" / "gallery-source.json").read_text())
-    if len(gallery) != 67 or len(source_gallery) != 67:
+    gallery = [item for item in gallery if item["id"] not in RETIRED_IDS]
+    source_gallery = [item for item in source_gallery if item["id"] not in RETIRED_IDS]
+    if len(gallery) != 57 or len(source_gallery) != 57:
         errors.append("gallery product count")
     gallery_by_id = {item["id"]: item["images"] for item in gallery}
     source_by_id = {item["id"]: item["images"] for item in source_gallery}
@@ -148,8 +153,39 @@ def main() -> None:
             errors.append(f"{product['slug']} single image has gallery controls")
         if len(images) > 1 and "gallery-thumbs" not in page:
             errors.append(f"{product['slug']} missing thumbnails")
-    if image_total != 227:
+    expected_images = sum(len(item["images"]) for item in source_gallery)
+    if image_total != expected_images:
         errors.append(f"gallery image total {image_total}")
+
+    published = []
+    for path in [ROOT / "products", ROOT / "sitemap.xml", ROOT / "index.html"]:
+        if path.is_file():
+            published.append(path.read_text())
+        else:
+            for file in path.rglob("*"):
+                if file.suffix in {".html", ".xml", ".json", ".js"}:
+                    published.append(file.read_text(errors="ignore"))
+    blob = "\n".join(published)
+    retired_needles = []
+    source_by_all = {item["id"]: item for item in SOURCE_ALL}
+    for item in RETIRED:
+        retired_needles.extend([item["id"], item["slug"], source_by_all[item["id"]]["long_url"]])
+        redirect = fetch(f"/products/{item['slug']}/")
+        if "noindex" not in redirect or "/products/" not in redirect:
+            errors.append(f"retired url {item['slug']} is not a noindex catalog redirect")
+        if f"https://aerokpi.com/products/{item['slug']}/" in (ROOT / "sitemap.xml").read_text():
+            errors.append(f"sitemap still lists retired {item['slug']}")
+        for asset in list((ROOT / "assets" / "img" / "products").glob(f"{item['id']}*")) + list((ROOT / "assets" / "img" / "gallery").glob(f"{item['id']}-*")):
+            errors.append(f"retired image still published: {asset.name}")
+    for needle in retired_needles:
+        # Redirect pages may keep the old slug in the file path only; the published HTML/sitemap/index must not offer the product.
+        hits = []
+        for file in list((ROOT / "products").rglob("*.html")) + [ROOT / "sitemap.xml", ROOT / "index.html", ROOT / "products" / "index.html"]:
+            text = file.read_text()
+            if needle in text and "noindex" not in text:
+                hits.append(str(file.relative_to(ROOT)))
+        if hits:
+            errors.append(f"retired reference {needle} in {hits[:4]}")
 
     sitemap = (ROOT / "sitemap.xml").read_text()
     for product in PRODUCTS:
@@ -162,7 +198,7 @@ def main() -> None:
         for err in errors:
             print(" -", err)
         raise SystemExit(1)
-    print("PASS 67 products, pages, images, buy links, sitemap, galleries, and core pages")
+    print("PASS 57 products, pages, images, buy links, sitemap, galleries, and core pages")
 
 
 if __name__ == "__main__":
