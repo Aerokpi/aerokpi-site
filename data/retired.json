@@ -1,8 +1,3 @@
 {
-  "retired": [
-    {"id": "smgaao", "slug": "daily-visual-management-board"},
-    {"id": "mfftu", "slug": "team-capacity-planner"},
-    {"id": "ypuwha", "slug": "ceo-dashboard"},
-    {"id": "hffbk", "slug": "crm-small-business"}
-  ]
+  "retired": []
 }

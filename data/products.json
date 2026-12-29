@@ -505,10 +505,10 @@
     "includes": [
       "Run your daily tier meeting from one workbook.",
       "Type yesterday's results for 8 KPIs (2 each for Safety, Quality, Delivery, Cost); each turns green, amber or red against its target.",
-      "The Dashboard shows the month as 8 KPI cards with 12-month sparklines and % green days, a day-by-day colour calendar, and open actions with overdue and escalated first.",
+      "The Dashboard shows the month as 8 KPI cards with 12-month sparklines and % green days, a day-by-day color calendar, and open actions with overdue and escalated first.",
       "Actions tab: owner, due date, status, escalate to Tier 2/3."
     ],
-    "description": "Run your daily tier meeting from one workbook. Type yesterday's results for 8 KPIs (2 each for Safety, Quality, Delivery, Cost); each turns green, amber or red against its target. The Dashboard shows the month as 8 KPI cards with 12-month sparklines and % green days, a day-by-day colour calendar, and open actions with overdue and escalated first. Actions tab: owner, due date, status, escalate to Tier 2/3. For supervisors, CI/Lean leads and plant managers. AI DISCLOSURE: Designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation and the files were opened and tested before listing. All demo data is fictional. Instant digital download: _DEMO.xlsx (worked example) + _BLANK.xlsx + How-to Guide PDF. Excel 2016+ / Excel for Mac; opens in Google Sheets (protection not carried over). No macros. Digital product, nothing ships."
+    "description": "Run your daily tier meeting from one workbook. Type yesterday's results for 8 KPIs (2 each for Safety, Quality, Delivery, Cost); each turns green, amber or red against its target. The Dashboard shows the month as 8 KPI cards with 12-month sparklines and % green days, a day-by-day color calendar, and open actions with overdue and escalated first. Actions tab: owner, due date, status, escalate to Tier 2/3. For supervisors, CI/Lean leads and plant managers. AI DISCLOSURE: Designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation and the files were opened and tested before listing. All demo data is fictional. Instant digital download: _DEMO.xlsx (worked example) + _BLANK.xlsx + How-to Guide PDF. Excel 2016+ / Excel for Mac; opens in Google Sheets (protection not carried over). No macros. Digital product, nothing ships."
   },
   {
     "id": "bghyf",
@@ -1385,6 +1385,30 @@
     "description": "Identify Root Causes Clearly \u2014 Stop Guessing the Problem If issues keep recurring\u2026 If teams jump to solutions without proper analysis\u2026 Or if root cause discussions lack structure\u2026 You don\u2019t need more brainstorming. You need a clear, structured method . What This Template Does This Fishbone Diagram (Ishikawa) Template provides a visual, structured approach to root cause analysis , helping teams break down complex problems into actionable insights. Built using Lean, Six Sigma, and continuous improvement principles used in real operational environments. Move from assumptions \u2192 structured root cause identification What This Enables \u2714 Clearly define and align on the problem statement \u2714 Organize potential causes across key categories \u2714 Identify true root causes \u2014 not just symptoms \u2714 Improve team collaboration during analysis sessions \u2714 Support corrective actions and continuous improvement Results You Can Expect \u2022 More effective root cause analysis \u2022 Fewer recurring issues \u2022 Better team alignment \u2022 Clearer problem-solving discussions No more unstructured brainstorming. No more guesswork. Just clear, visual problem analysis. What You Receive (Instant Download) \u2714 Editable PowerPoint Template (.PPTX) \u2714 easy to use Fishbone Diagram layout \u2714 Root Cause Analysis summary page Included Sections \u2022 Problem Statement \u2022 Key Cause Categories (People, Process, Equipment, Materials, Environment, Management) \u2022 Findings & Insights \u2022 Identified Root Causes \u2022 Action Plan Who This Is For \u2022 Operations Managers \u2022 Lean / Six Sigma Professionals \u2022 Manufacturing & Aerospace Teams \u2022 Continuous Improvement Leaders \u2022 Quality & Process Engineers \u2022 Business Analysts Real-World Use Cases \u2022 Production delays \u2022 Quality defects \u2022 Customer complaints \u2022 Process inefficiencies \u2022 Service breakdowns Why This Template Is Different This is not just a diagram \u2014 it\u2019s a structured RCA tool : \u2022 Built for real operational use \u2022 Organized for clear thinking and analysis \u2022 Presentation-prepared for team reviews \u2022 Based on proven industry methods Example Application Use it to analyze problems like: \u201cDelayed service impacting customer satisfaction\u201d Replace with your own scenario and start immediately. \u26a0\ufe0f Important Notes \u2022 Digital download only (no physical item) \u2022 Compatible with Microsoft PowerPoint Built for Real Problem Solving Designed for teams that need clarity, structure, and actionable insights \u2014 not just diagrams. \u2b50 Why Choose This Template? Because effective root cause analysis requires: \u2022 Structure \u2022 Visibility \u2022 Consistency \ud83d\udc49 This gives your team all three."
   },
   {
+    "id": "smgaao",
+    "slug": "daily-visual-management-board",
+    "name": "Daily Visual Management Board",
+    "category": "lean",
+    "category_label": "Lean & Continuous Improvement",
+    "blurb": "Track daily and weekly goals in an Excel workbook and review them on a printable board with a daily tracking wheel.",
+    "price": 9.99,
+    "price_label": "$9.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/smgaao",
+    "etsy_url": "",
+    "live_title": "Daily Visual Management Board \u2013 Excel Workbook with Daily Tracking Wheel",
+    "image": "/assets/img/products/smgaao.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/smgaao-og.jpg",
+    "includes": [
+      "Daily tracking wheel \u2013 a circular Excel chart with one labeled ring for each daily goal and day numbers around the outside. It updates when you change the daily entries.",
+      "Automatic months \u2013 days adjust to months with 28, 29, 30 or 31 days.",
+      "Weekly goals \u2013 track goals F and G across up to five weeks.",
+      "Main problems \u2013 record what kept each goal from green.",
+      "Month summary \u2013 counts of Green, Yellow and Red days, days marked and percentage green for each daily goal.",
+      "Editable color legend \u2013 define what Green, Yellow and Red mean for your team."
+    ],
+    "description": "This product is an Excel workbook (.xlsx), not a PowerPoint presentation. Track your team's daily and weekly results in one spreadsheet and review them on a printable visual board at daily huddles and tier meetings. WHAT'S IN THE WORKBOOK \u2022 Daily Status \u2013 enter the month, area or team, supervisor and shift. Write targets for five daily goals (A\u2013E) and two weekly goals (F and G), then choose Green, Yellow or Red from drop-down lists. \u2022 Daily tracking wheel \u2013 a circular Excel chart with one labeled ring for each daily goal and day numbers around the outside. It updates when you change the daily entries. \u2022 Automatic months \u2013 days adjust to months with 28, 29, 30 or 31 days. \u2022 Weekly goals \u2013 track goals F and G across up to five weeks. \u2022 Main problems \u2013 record what kept each goal from green. \u2022 Month summary \u2013 counts of Green, Yellow and Red days, days marked and percentage green for each daily goal. \u2022 Editable color legend \u2013 define what Green, Yellow and Red mean for your team. \u2022 Start Here \u2013 a short overview and color key. The Board prints on one US Letter landscape page. Includes a completed DEMO with fictional details and a BLANK workbook for your own team. FILES (one ZIP download, three files) \u2022 Daily-Visual-Management-Board_DEMO.xlsx \u2013 completed example Excel workbook \u2022 Daily-Visual-Management-Board_BLANK.xlsx \u2013 empty Excel workbook, ready to use \u2022 Daily-Visual-Management-Board_How-to-Guide.pdf \u2013 three-page how-to guide FORMATS AND TESTING Excel workbook (.xlsx), compatible with Excel 2016 and later. No macros. This version is an Excel workbook and does not include PowerPoint slides. These files were opened and tested in LibreOffice only. Digital download \u2013 no physical item ships. A working team tracking template, not a certification or compliance document. HOW THIS WAS MADE Designed by AeroKPI with AI assistance. AI tools helped draft the text, spreadsheet formulas and layout, and the files were opened and tested in LibreOffice before listing. All demo details are fictional. The listing images are made from renders of the files; the last image is an unedited screenshot of the workbook open in LibreOffice."
+  },
+  {
     "id": "tyvdu",
     "slug": "manufacturing-kpi-dashboard",
     "name": "Manufacturing KPI Dashboard",
@@ -1455,6 +1479,54 @@
     "description": "Track multi-operation production schedules with a true Line of Balance (LOB) and WIP workbook. Compare cumulative actual completions against lead-time-adjusted LOB targets across up to 12 sequential operations, balance weekly WIP against promised deliveries and contract requirements, and spot past-due or at-risk lots before shipments slip. Enter up to 20 holidays or plant closure dates on Settings; projected finish dates skip those days as well as weekends. Built for production supervisors, planners, and manufacturing engineers who review schedules and WIP in daily or weekly meetings. WHAT YOU SEE ON THE DASHBOARD \u2022 6 KPI tiles: 12-Week Promised Qty, Completed Units, Active WIP Units, Operations Behind LOB, Lots Past Due / At Risk, and End Balance to Promise \u2022 Line of Balance chart: lead-time-adjusted LOB Target vs Actual Completed across all 12 operations \u2022 12-Week Cumulative WIP Balance chart: running surplus or shortfall vs Promised deliveries and Contract requirements \u2022 Operation-by-Operation LOB & WIP table with Operators Needed, Est. Yield %, Lead Time, Cumulative LT, LOB Target, Actual Done, WIP, Variance, Yield-Adjusted Input, and color-coded LOB Status \u2022 Print-ready on one landscape page WHAT'S INSIDE (6 VISIBLE TABS) \u2022 Dashboard \u2013 executive LOB overview with live KPIs, 2 charts, and 12-operation matrix \u2022 Start Here \u2013 quick-start steps, color key, and LOB formula definitions \u2022 Operations & LOB \u2013 up to 12 sequential operations with operators, yield %, op & cumulative lead times, LOB targets, actuals, WIP, and status \u2022 Weekly Balance \u2013 12 weekly delivery buckets comparing cumulative stock/output against Promised and Contract quantities \u2022 Lot & WIP Tracker \u2013 up to 60 production lots with Start Qty, Scrap, auto Yield %, Good Qty, Current Operation, Remaining LT, WORKDAY Projected Finish (skips weekends and your holidays), Days Past Due, Risk Flag, and Comments \u2022 Settings \u2013 plant name, program/part #, review date, Week 1 anchor, beginning finished stock, critical-behind threshold, and up to 20 editable holidays or plant closures An AS9100-style / ISO 9001-style operational planning aid, not a certification or a statement of compliance. FILES \u2022 DEMO workbook with fictional sample data (12 operations, 12-week schedule, 14 production lots) \u2022 BLANK workbook ready for your own routing, schedule, and lots \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import), though sheet protection is not carried over. No macros, no add-ins. Dashboard tab is protected without a password so formulas don't get typed over. Digital download \u2013 no physical item ships. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real screenshots of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
   },
   {
+    "id": "hffbk",
+    "slug": "crm-small-business",
+    "name": "CRM & Operations Tracker",
+    "category": "business",
+    "category_label": "General Business",
+    "blurb": "Track leads, customer follow-ups, and daily activity, with pipeline and booked revenue on the dashboard.",
+    "price": 29.99,
+    "price_label": "$29.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/hffbk",
+    "etsy_url": "",
+    "live_title": "CRM & Operations Tracker \u2013 Sales Pipeline, Lead Follow-Up & Revenue Dashboard (Excel & Google Sheets)",
+    "image": "/assets/img/products/hffbk.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/hffbk-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, tab guide and color key",
+      "Leads \u2013 up to 80 leads with dropdowns, estimated value, owner, next follow-up, follow-up status, and entry checks",
+      "Customer Follow-Up \u2013 up to 50 completed jobs with satisfaction call, review, recurring service, and follow-up status",
+      "Daily Activity \u2013 35 days of inquiries, deals won, revenue booked, outreach, jobs, reviews, recurring conversion, and cancellations, with weekly and period totals and goal progress",
+      "Settings \u2013 business name, reporting date, period start, follow-up windows, goals, lead sources with ad spend, service types, and team members FILES (one ZIP download)",
+      "DEMO workbook with a fictional service business, leads, customer follow-ups, and daily activity"
+    ],
+    "description": "Track leads from first inquiry to won or lost, keep customer follow-ups on schedule, and record daily activity for a 35-day period. The dashboard brings pipeline, follow-ups, lead sources, and booked revenue together. Built for small service businesses and the people who answer inquiries, send estimates, and follow up with customers. WHAT'S INSIDE \u2022 Dashboard \u2013 open leads, open pipeline, win rate, won value, overdue follow-ups, revenue booked, pipeline by stage, a follow-up queue sorted by oldest due date within Overdue and Due Soon, and a lead source summary with ad spend, cost per lead, cost per acquisition, and return on ad spend (cost totals use only sources with ad spend above zero) \u2022 Start Here \u2013 quick start, tab guide and color key \u2022 Leads \u2013 up to 80 leads with dropdowns, estimated value, owner, next follow-up, follow-up status, and entry checks \u2022 Customer Follow-Up \u2013 up to 50 completed jobs with satisfaction call, review, recurring service, and follow-up status \u2022 Daily Activity \u2013 35 days of inquiries, deals won, revenue booked, outreach, jobs, reviews, recurring conversion, and cancellations, with weekly and period totals and goal progress \u2022 Settings \u2013 business name, reporting date, period start, follow-up windows, goals, lead sources with ad spend, service types, and team members FILES (one ZIP download) \u2022 DEMO workbook with a fictional service business, leads, customer follow-ups, and daily activity \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import). No macros, no add-ins. Digital download \u2013 no physical item ships. A planning aid, not a compliance document. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real renders of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
+    "id": "mfftu",
+    "slug": "team-capacity-planner",
+    "name": "Team Capacity Planner",
+    "category": "business",
+    "category_label": "General Business",
+    "blurb": "Plan each person's workload, utilization, remaining capacity, overload, and labor cost.",
+    "price": 24.99,
+    "price_label": "$24.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/mfftu",
+    "etsy_url": "",
+    "live_title": "Team Capacity Planner \u2013 Workload, Utilization & Labor Cost (Excel & Google Sheets)",
+    "image": "/assets/img/products/mfftu.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/mfftu-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, tab guide and color key",
+      "Team Roster \u2013 up to 10 people with role, hourly rate, and available hours for each month",
+      "Projects & Tasks \u2013 project details and up to 20 tasks with planned hours, dates, and weekday count",
+      "Daily Hours \u2013 hours per person per day for 12 months, with allocated, remaining, utilization, status, and cost",
+      "Monthly Summary \u2013 utilization, status, and cost by person and month, plus year totals",
+      "Settings \u2013 team name, planning year, dashboard month, and utilization thresholds FILES (one ZIP download)"
+    ],
+    "description": "Plan each person's workload across the year: enter available hours and hourly rates, assign daily hours, and review utilization, remaining capacity, overload, and labor cost. This planner is about people's workload. It is not a machine or equipment capacity model. WHAT'S INSIDE \u2022 Dashboard \u2013 selected-month KPIs (allocated hours, available hours, team utilization, people overloaded, overloaded person-months, labor cost), utilization by person against the Available Below line, monthly labor cost with team utilization, and the person workload table \u2022 Start Here \u2013 quick start, tab guide and color key \u2022 Team Roster \u2013 up to 10 people with role, hourly rate, and available hours for each month \u2022 Projects & Tasks \u2013 project details and up to 20 tasks with planned hours, dates, and weekday count \u2022 Daily Hours \u2013 hours per person per day for 12 months, with allocated, remaining, utilization, status, and cost \u2022 Monthly Summary \u2013 utilization, status, and cost by person and month, plus year totals \u2022 Settings \u2013 team name, planning year, dashboard month, and utilization thresholds FILES (one ZIP download) \u2022 DEMO workbook with a fictional team, project, and daily hours \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import). No macros, no add-ins. Digital download \u2013 no physical item ships. A planning aid, not a compliance document. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real renders of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
     "id": "pmigbh",
     "slug": "team-kpi-okr-dashboard",
     "name": "Team KPI & OKR Dashboard",
@@ -1477,6 +1549,30 @@
       "Settings \u2013 organization name, review period, optional review date, and thresholds FILES"
     ],
     "description": "Track top-level team goals and the supporting sub-goals that drive them in one clean, executive Excel dashboard. Assign accountable owners and roles, set Start and Target values, update Current results, and review live progress by team, status, and owner. Goals & Sub-Goals holds up to 120 rows across up to 12 teams or departments and up to 25 accountable owners. Achieved % works automatically for both higher-is-better metrics (like revenue or conversion rate) and lower-is-better metrics (like churn or response time), and every parent Goal rolls up the average progress of its supporting Sub-Goals. WHAT YOU SEE ON THE DASHBOARD \u2022 6 KPI tiles: Top-Level Goals, Sub-Goals, Overall Progress %, On Track / Finished, Off Track / At Risk, and Overdue Items \u2022 Progress by Team table and horizontal bar chart across up to 12 teams \u2022 Status Breakdown table and stacked chart across Finished, On Track, Partly Finished, At Risk, Off Track, and Aborted \u2022 Top-Level Goals & Sub-Goal Rollup Board with Owner, Role, Start, Target, Current, Goal %, Sub-Goals %, and color-coded Status \u2022 Print-ready on one landscape page for weekly or monthly reviews WHAT'S INSIDE (6 VISIBLE TABS) \u2022 Dashboard \u2013 executive view with live KPIs, 2 charts, and parent-goal rollup \u2022 Start Here \u2013 quick-start steps, color key, and formula notes \u2022 Goals & Sub-Goals \u2013 120-row data table with auto Role lookup, Achieved %, Sub-Goal Avg %, Days Left, and Overdue alerts \u2022 Team & Owner View \u2013 automatic progress, status, and overdue rollups by Team and by Accountable Owner \u2022 Team Directory \u2013 editable list of up to 12 Teams and up to 25 Owners with Roles \u2022 Settings \u2013 organization name, review period, optional review date, and thresholds FILES \u2022 DEMO workbook with fictional sample data (6 cross-functional teams, 6 parent Goals, 14 Sub-Goals) \u2022 BLANK workbook ready for your own teams and goals \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import), though sheet protection is not carried over. No macros, no add-ins. Dashboard and rollup tabs are protected without a password so formulas don't get typed over. Digital download \u2013 no physical item ships. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real screenshots of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
+  },
+  {
+    "id": "ypuwha",
+    "slug": "ceo-dashboard",
+    "name": "CEO Dashboard",
+    "category": "business",
+    "category_label": "General Business",
+    "blurb": "Review finance, people, customers, and operations in one executive view with monthly results and targets.",
+    "price": 26.99,
+    "price_label": "$26.99",
+    "buy_url": "https://aerokpi.gumroad.com/l/CEODashboard",
+    "etsy_url": "",
+    "live_title": "CEO Dashboard \u2013 Finance, People, Customers & Operations (Excel & Google Sheets)",
+    "image": "/assets/img/products/ypuwha.webp",
+    "og_image": "https://aerokpi.com/assets/img/products/ypuwha-og.jpg",
+    "includes": [
+      "Start Here \u2013 quick start, list of tabs, and color key",
+      "Financials \u2013 monthly product sales, service revenue, costs, gross profit, EBIT, net profit, and targets, with year totals",
+      "People \u2013 employee net promoter score (eNPS), customer net promoter score (NPS), and monthly performance ratings for up to 20 employees",
+      "Operations \u2013 employee cost compared with product sales, stock value, items available, and items purchased and sold across three editable product groups",
+      "Settings \u2013 company name, reporting year, and the month the dashboard reports through FILES (one ZIP download)",
+      "DEMO workbook with a fictional company, employees, financial results, and inventory"
+    ],
+    "description": "Review finance, people, customers, and operations in one executive view: enter monthly results and targets, choose a reporting month, and compare year-to-date results with your targets. The dashboard brings together revenue and profit, employee and customer scores, headcount, employee cost, and inventory for a monthly business review. WHAT'S INSIDE \u2022 Dashboard \u2013 year-to-date income statement, six cards with actual, target, and variance (revenue, operating expenses, EBIT margin, gross profit, EBIT, net profit), employee and customer scores, headcount, top performer, and six charts \u2022 Start Here \u2013 quick start, list of tabs, and color key \u2022 Financials \u2013 monthly product sales, service revenue, costs, gross profit, EBIT, net profit, and targets, with year totals \u2022 People \u2013 employee net promoter score (eNPS), customer net promoter score (NPS), and monthly performance ratings for up to 20 employees \u2022 Operations \u2013 employee cost compared with product sales, stock value, items available, and items purchased and sold across three editable product groups \u2022 Settings \u2013 company name, reporting year, and the month the dashboard reports through FILES (one ZIP download) \u2022 DEMO workbook with a fictional company, employees, financial results, and inventory \u2022 BLANK workbook ready for your data \u2022 3-page how-to guide PDF Excel 2016 or newer (Windows and Mac); also opens in Google Sheets (File > Import). No macros, no add-ins. Digital download \u2013 no physical item ships. A planning aid, not a compliance document. How this was made: designed by AeroKPI with AI assistance. AI tools helped draft the text, formulas and layout. Every formula was checked against an independent recalculation, and the files were opened and tested in LibreOffice before listing. All demo data is fictional. The listing images are made from real renders of the workbook; 06-real-screenshot-unedited.png is an unedited view of the item."
   },
   {
     "id": "vwdus",

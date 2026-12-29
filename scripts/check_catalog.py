@@ -46,13 +46,13 @@ def price_label(price: float) -> str:
 
 def main() -> None:
     errors = []
-    if len(SOURCE) != 66 or len(PRODUCTS) != 66:
+    if len(SOURCE) != 70 or len(PRODUCTS) != 70:
         errors.append(f"counts source={len(SOURCE)} products={len(PRODUCTS)}")
 
     by_id = {p["id"]: p for p in PRODUCTS}
     index = fetch("/products/")
     cards = re.findall(r'class="card catalog-card" data-id="([^"]+)"', index)
-    if len(cards) != 66 or len(set(cards)) != 66:
+    if len(cards) != 70 or len(set(cards)) != 70:
         errors.append(f"index catalog cards {len(cards)} unique {len(set(cards))}")
 
     for item in SOURCE:
@@ -121,7 +121,7 @@ def main() -> None:
     source_gallery = json.loads((ROOT / "data" / "gallery-source.json").read_text())
     gallery = [item for item in gallery if item["id"] not in RETIRED_IDS]
     source_gallery = [item for item in source_gallery if item["id"] not in RETIRED_IDS]
-    if len(gallery) != 66 or len(source_gallery) != 66:
+    if len(gallery) != 70 or len(source_gallery) != 70:
         errors.append("gallery product count")
     gallery_by_id = {item["id"]: item["images"] for item in gallery}
     source_by_id = {item["id"]: item["images"] for item in source_gallery}
@@ -198,7 +198,7 @@ def main() -> None:
         for err in errors:
             print(" -", err)
         raise SystemExit(1)
-    print("PASS 66 products, pages, images, buy links, sitemap, galleries, and core pages")
+    print("PASS 70 products, pages, images, buy links, sitemap, galleries, and core pages")
 
 
 if __name__ == "__main__":
