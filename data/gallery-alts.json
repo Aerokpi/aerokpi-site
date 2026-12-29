@@ -225,5 +225,19 @@
   "qqfjwy-02.jpg": "How It Works screen listing project dashboard setup steps.",
   "qqfjwy-03.jpg": "Save Hours of Work screen showing task and budget tracking previews.",
   "qqfjwy-04.jpg": "Features and Benefits screen listing project dashboard features.",
-  "qqfjwy-05.jpg": "Zoom into the Dashboard screen showing project KPIs and charts."
+  "qqfjwy-05.jpg": "Zoom into the Dashboard screen showing project KPIs and charts.",
+  "lnfmqj-x01.jpg": "Version 2 A3 Report showing the background, current problem, target condition, 5 Whys and root causes.",
+  "lnfmqj-x02.jpg": "Version 2 Countermeasures & Action Plan linking each countermeasure to a root cause, with action type and responsible role.",
+  "lnfmqj-x03.jpg": "Version 2 Follow-up & Effectiveness sheet showing before-and-after measurements, a comparison chart and the effectiveness verdict.",
+  "lnfmqj-x04.jpg": "Version 2 list of possible causes with categories, evidence or checks, and confirmation results.",
+  "vxmvpm-x01.jpg": "Master Production Schedule Items sheet listing stock on hand, safety stock, lot size, lead time, work center and hours per unit.",
+  "vxmvpm-x02.jpg": "Supplier Quality & Delivery Scorecard monthly data entry sheet showing January deliveries, rejected quantities, acceptance rates and on-time delivery for demo suppliers.",
+  "vxmvpm-x03.jpg": "SPC Control Chart & Cpk workbook showing process capability results, including Cp, Cpk, Pp and Ppk, and the stability verdict.",
+  "bghyf-x01.jpg": "Cpk Quick Check inputs and results showing specification limits, summary statistics, capability indices and a Marginal verdict.",
+  "bghyf-x02.jpg": "Cpk Quick Check Data sheet showing sample measurements in time order and their calculated moving ranges.",
+  "bghyf-x03.jpg": "Cpk Quick Check Start Here sheet explaining how to use the workbook and what each tab contains.",
+  "iqyzvp-x01.jpg": "Sample internal audit schedule showing audit dates, audit numbers, clauses 4 through 6.3, the scheduled auditor and nonconformance tracking.",
+  "iqyzvp-x02.jpg": "Blank internal audit schedule prefilled with clauses 4 through 8.1 and empty columns for dates, audit numbers, auditors and nonconformances.",
+  "hcjkv-x01.jpg": "Sample training matrix listing employees, job titles and training dates for seven documents, with expired training highlighted in red.",
+  "hcjkv-x02.jpg": "Editable Training Matrix sheet with employee, title, start date and training columns, including a Safety Training example for the placeholder John Smith."
 }

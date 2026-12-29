@@ -13,6 +13,21 @@
     "file": "gallery/vxmvpm-02.jpg",
     "w": 1600,
     "h": 900
+   },
+   {
+    "file": "gallery/vxmvpm-x01.jpg",
+    "w": 1600,
+    "h": 774
+   },
+   {
+    "file": "gallery/vxmvpm-x02.jpg",
+    "w": 1600,
+    "h": 511
+   },
+   {
+    "file": "gallery/vxmvpm-x03.jpg",
+    "w": 1600,
+    "h": 479
    }
   ]
  },
@@ -410,6 +425,26 @@
     "file": "gallery/lnfmqj-01.jpg",
     "w": 1280,
     "h": 720
+   },
+   {
+    "file": "gallery/lnfmqj-x01.jpg",
+    "w": 1600,
+    "h": 1277
+   },
+   {
+    "file": "gallery/lnfmqj-x02.jpg",
+    "w": 1600,
+    "h": 912
+   },
+   {
+    "file": "gallery/lnfmqj-x03.jpg",
+    "w": 1600,
+    "h": 778
+   },
+   {
+    "file": "gallery/lnfmqj-x04.jpg",
+    "w": 1600,
+    "h": 842
    }
   ]
  },
@@ -666,6 +701,21 @@
     "file": "gallery/bghyf-01.jpg",
     "w": 1600,
     "h": 1600
+   },
+   {
+    "file": "gallery/bghyf-x01.jpg",
+    "w": 1600,
+    "h": 533
+   },
+   {
+    "file": "gallery/bghyf-x02.jpg",
+    "w": 637,
+    "h": 763
+   },
+   {
+    "file": "gallery/bghyf-x03.jpg",
+    "w": 1600,
+    "h": 834
    }
   ]
  },
@@ -1372,6 +1422,16 @@
     "file": "gallery/iqyzvp-01.jpg",
     "w": 1536,
     "h": 1024
+   },
+   {
+    "file": "gallery/iqyzvp-x01.jpg",
+    "w": 1600,
+    "h": 409
+   },
+   {
+    "file": "gallery/iqyzvp-x02.jpg",
+    "w": 1600,
+    "h": 527
    }
   ]
  },
@@ -1384,6 +1444,16 @@
     "file": "gallery/hcjkv-01.jpg",
     "w": 1024,
     "h": 1536
+   },
+   {
+    "file": "gallery/hcjkv-x01.jpg",
+    "w": 1600,
+    "h": 962
+   },
+   {
+    "file": "gallery/hcjkv-x02.jpg",
+    "w": 1600,
+    "h": 787
    }
   ]
  },
