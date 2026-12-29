@@ -48,7 +48,7 @@ META = {
     "qqiamt": ("ncr-mrb-disposition-log", "NCR & MRB Disposition Log", "quality", "Nonconformance register with MRB disposition, Pareto charts, and cost of poor quality by month."),
     "qcjjve": ("layered-process-audit-tracker", "Layered Process Audit Tracker", "quality", "LPA schedule, results, and findings for supervisors, managers, and plant leadership, with a completion dashboard."),
     "sdnqzv": ("master-production-schedule", "Master Production Schedule & Job Shop Scheduler", "production", "12-week MPS grid with available-to-promise, job schedule, and work-center load for up to 20 items."),
-    "kanqk": ("line-of-balance-wip-tracker", "Line of Balance & WIP Tracker", "production", "Operation-by-operation WIP, promised quantities, need dates, and schedule-risk flags for production reviews."),
+    "kanqk": ("line-of-balance-wip-tracker", "Line of Balance & WIP Tracker", "production", "Compare completions with line-of-balance targets across up to 12 operations, and track WIP, lots, and promised deliveries."),
     "joilay": ("work-order-tracker", "Work Order Tracker & Job Traveler", "production", "Track manufacturing work orders, routing steps, current work center, late jobs, and a printable job traveler."),
     "trnlmj": ("machine-capacity-planner", "Machine Capacity Planner", "production", "12-week load versus capacity by machine or cell, with bottleneck ranking and an overtime what-if."),
     "gdcgcx": ("machine-shop-quote-calculator", "Machine Shop Quote Calculator & Job Costing", "production", "Build shop rates and quantity-break quotes, then compare estimated and actual hours and margin."),
@@ -57,8 +57,8 @@ META = {
     "gmfrat": ("value-stream-map-calculator", "Value Stream Map Calculator", "production", "Turn walk-the-flow notes into takt, process data boxes, lead-time ladder, and current versus future state."),
     "cbtvnm": ("kanban-sizing-two-bin", "Kanban Sizing & Two-Bin Calculator", "production", "Size pull loops from demand and lead time, including safety stock, reorder point, two-bin size, and printable cards."),
     "gruwsu": ("5s-audit-scorecard", "5S Audit Scorecard & Area Maturity Tracker", "lean", "Monthly 5S audits by area, with maturity level, weakest S, and findings tracked to owners and due dates."),
-    "fyeynz": ("5s-sop-template", "5S SOP Word Template", "lean", "Editable standard-work procedures for Sort and Set in Order so 5S steps stay consistent across areas."),
-    "fkecu": ("5s-red-tag-template", "5S Red Tag Template", "lean", "Printable red-tag zone log and tags for tracking unnecessary items during 5S Sort."),
+    "fyeynz": ("5s-sop-template", "5S Procedure (SOP)", "lean", "Write a 5S procedure covering Sort, Set in Order, Shine, Standardize, and Sustain, with an audit checklist."),
+    "fkecu": ("5s-red-tag-template", "5S Red Tag Kit", "lean", "Log 5S red tags, print tags from the log, and post a red-tag area sign."),
     "hzzewf": ("kaizen-idea-tracker", "Kaizen Idea Tracker", "lean", "Employee suggestion log with impact/effort priority, review queue, savings, and recognition."),
     "ydbrbo": ("smed-changeover-analysis", "SMED Changeover Analysis", "lean", "Break a changeover into elements, separate internal and external work, and compare setup time before and after."),
     "sfcyfd": ("poka-yoke-error-proofing", "Poka-Yoke Error-Proofing Register", "lean", "List error-proofing devices, schedule challenge checks, and flag failed or bypassed devices."),
@@ -79,8 +79,8 @@ META = {
     "itqesb": ("free-5whys-fishbone-kit", "Free 5 Whys + Fishbone Kit", "root-cause", "DEMO and BLANK 5 Whys and fishbone workbooks plus a 1-page guide for evidence-based root cause work."),
     "lnfmqj": ("a3-capa-problem-solver", "A3 + CAPA Problem Solver", "root-cause", "One-page A3 with auto-drawn fishbone, linked countermeasures, CAPA register, and before/after effectiveness check."),
     "xvuka": ("8d-capa-tracker", "8D Report + CAPA Tracker", "root-cause", "Corrective action log with containment, 8D report, effectiveness checks, and overdue flags."),
-    "mgmqp": ("5-whys-template", "5 Whys Template", "root-cause", "Root cause worksheet for Lean problem solving, with PDF and PowerPoint files included."),
-    "blsdxw": ("a3-problem-solving", "A3 Problem Solving Template", "root-cause", "A3 report that walks from problem and current condition through 5 Whys, fishbone, countermeasures, and results."),
+    "mgmqp": ("5-whys-template", "5 Whys Root Cause Kit", "root-cause", "Work a three-path 5 Whys analysis, track follow-up actions, and use a printable form and training deck."),
+    "blsdxw": ("a3-problem-solving", "A3 Problem Solving System", "root-cause", "Run an A3 investigation with Pareto, 6M fishbone, 5 Whys, a target glidepath, and a printable A3 report."),
     "ohgdd": ("fishbone-diagram", "Fishbone Diagram Template", "root-cause", "Editable Ishikawa cause-and-effect diagram using the 6M categories for root cause discussions."),
     "pktpjh": ("risk-opportunity-register", "Risk & Opportunity Register", "root-cause", "Score risks and opportunities, plan responses, and review a 5x5 heat map of current, inherent, and residual scores."),
     "sxrny": ("internal-audit-schedule", "Internal Audit Schedule & Checklist Kit", "qms", "Risk-based audit plan, process checklist, findings log, and audit report for the year's internal audits."),
@@ -93,7 +93,7 @@ META = {
     "cmfsr": ("multi-platform-seller-pl", "Multi-Platform Seller P&L Tracker", "business", "Combine Etsy, Gumroad, and Shopify sales and fees into a monthly P&L with net profit and margin."),
     "hffbk": ("crm-small-business", "CRM for Small Business", "business", "Sales pipeline, lead tracker, and revenue dashboard for a small service business."),
     "mfftu": ("team-capacity-planner", "Team Capacity Planner", "business", "Team workload, utilization, and resource planning dashboard for seeing who is available or over capacity."),
-    "pmigbh": ("team-kpi-okr-dashboard", "Team KPI & OKR Dashboard", "business", "Track team goals, owners, starting and target values, and current status for review meetings."),
+    "pmigbh": ("team-kpi-okr-dashboard", "Team KPI & OKR Dashboard", "business", "Track team goals and sub-goals with owners, start and target values, current results, and progress by team, status, and owner."),
     "vdamt": ("quarterly-okr-planner", "Quarterly OKR Planner", "business", "Plan quarterly objectives and key results, then log weekly values and confidence scores."),
     "ypuwha": ("ceo-dashboard", "CEO Dashboard", "business", "Executive KPI dashboard covering finance, operations, and team tracking for a small business owner."),
     "vwdus": ("goal-tracker", "Goal Tracker", "business", "Personal milestone and goal dashboard with monthly planning and progress tracking."),
@@ -339,6 +339,13 @@ def gallery_html(product: dict, gallery: dict) -> str:
     )
 
 
+def etsy_link(product: dict, klass: str) -> str:
+    url = product.get("etsy_url")
+    if not url:
+        return ""
+    return f'<a class="{klass}" href="{esc(url)}" rel="noopener">Buy on Etsy</a>'
+
+
 def card_html(product: dict, lazy: bool = True, catalog: bool = True) -> str:
     loading = ' loading="lazy"' if lazy else ""
     klass = "card catalog-card" if catalog else "card"
@@ -352,6 +359,7 @@ def card_html(product: dict, lazy: bool = True, catalog: bool = True) -> str:
     <div class="card-actions">
       <a class="btn btn-navy" href="/products/{esc(product['slug'])}/">View details</a>
       <a class="btn btn-primary buy-link" href="{esc(product['buy_url'])}" rel="noopener">Buy on Gumroad</a>
+      {etsy_link(product, "btn btn-ghost")}
     </div>
   </div>
 </article>"""
@@ -413,6 +421,7 @@ def build() -> None:
             "price": item["live_price"],
             "price_label": price_label(item["live_price"]),
             "buy_url": item["long_url"],
+            "etsy_url": item.get("etsy_url", ""),
             "live_title": item["live_title"],
             "image": image,
             "og_image": og_image,
@@ -532,6 +541,7 @@ def build() -> None:
         <p>{esc(product['blurb'])}</p>
         <div class="actions">
           <a class="btn btn-primary buy-link" href="{esc(product['buy_url'])}" rel="noopener">{"Get it free on Gumroad" if product["price"] == 0 else "Buy on Gumroad"}</a>
+          {etsy_link(product, "btn btn-ghost")}
           <a class="btn btn-ghost" href="/products/">Back to catalog</a>
         </div>
         <p class="note">Digital download from the AeroKPI Gumroad listing. Open that page for the exact file list and compatibility notes.</p>

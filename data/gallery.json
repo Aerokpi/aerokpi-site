@@ -2073,6 +2073,112 @@
     ]
   },
   {
+    "id": "fyeynz",
+    "images": [
+      {
+        "id": "fyeynz-01",
+        "src": "/assets/img/gallery/fyeynz-01.webp",
+        "thumb": "/assets/img/gallery/fyeynz-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "5S Procedure cover showing the first page of the workplace procedure with document details, contents, purpose, and scope."
+      },
+      {
+        "id": "fyeynz-02",
+        "src": "/assets/img/gallery/fyeynz-02.webp",
+        "thumb": "/assets/img/gallery/fyeynz-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Procedure page with numbered steps for planning, Sort, Set in Order, Shine, and Standardize."
+      },
+      {
+        "id": "fyeynz-03",
+        "src": "/assets/img/gallery/fyeynz-03.webp",
+        "thumb": "/assets/img/gallery/fyeynz-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Definitions table for each S, red tag, and area standard, above roles and responsibilities for the 5S program."
+      },
+      {
+        "id": "fyeynz-04",
+        "src": "/assets/img/gallery/fyeynz-04.webp",
+        "thumb": "/assets/img/gallery/fyeynz-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "5S audit checklist pages showing scored items, scores by S, actions from the audit, and revision history."
+      },
+      {
+        "id": "fyeynz-05",
+        "src": "/assets/img/gallery/fyeynz-05.webp",
+        "thumb": "/assets/img/gallery/fyeynz-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK Word procedures, the how-to guide, and the procedure sections."
+      },
+      {
+        "id": "fyeynz-06",
+        "src": "/assets/img/gallery/fyeynz-06.webp",
+        "thumb": "/assets/img/gallery/fyeynz-06-thumb.webp",
+        "width": 1275,
+        "height": 1650,
+        "alt": "Unedited procedure page showing numbered steps for planning, Sort, Set in Order, Shine, and Standardize."
+      }
+    ]
+  },
+  {
+    "id": "fkecu",
+    "images": [
+      {
+        "id": "fkecu-01",
+        "src": "/assets/img/gallery/fkecu-01.webp",
+        "thumb": "/assets/img/gallery/fkecu-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "5S Red Tag Kit cover showing the summary sheet with status counts, disposition summary, and a follow-up list."
+      },
+      {
+        "id": "fkecu-02",
+        "src": "/assets/img/gallery/fkecu-02.webp",
+        "thumb": "/assets/img/gallery/fkecu-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Red tag summary with status counts, overdue and due-soon tags, a disposition summary, and a follow-up list."
+      },
+      {
+        "id": "fkecu-03",
+        "src": "/assets/img/gallery/fkecu-03.webp",
+        "thumb": "/assets/img/gallery/fkecu-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Red Tag Log with one row per tag, decision due dates, color-coded timing, and entry checks."
+      },
+      {
+        "id": "fkecu-04",
+        "src": "/assets/img/gallery/fkecu-04.webp",
+        "thumb": "/assets/img/gallery/fkecu-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Printable red tags filled from the log beside a red tag area sign with location, owner, rules, and disposition options."
+      },
+      {
+        "id": "fkecu-05",
+        "src": "/assets/img/gallery/fkecu-05.webp",
+        "thumb": "/assets/img/gallery/fkecu-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK red tag workbooks, the how-to guide, and the workbook tabs."
+      },
+      {
+        "id": "fkecu-06",
+        "src": "/assets/img/gallery/fkecu-06.webp",
+        "thumb": "/assets/img/gallery/fkecu-06-thumb.webp",
+        "width": 1400,
+        "height": 1082,
+        "alt": "Unedited Red Tag Log screenshot showing tag rows, statuses, dispositions, and timing for fictional demo data."
+      }
+    ]
+  },
+  {
     "id": "iqyzvp",
     "images": [
       {
@@ -2111,6 +2217,120 @@
         "width": 1024,
         "height": 1536,
         "alt": "Training Matrix Excel Template cover for AS9100 and ISO, with a matrix preview."
+      }
+    ]
+  },
+  {
+    "id": "mgmqp",
+    "images": [
+      {
+        "id": "mgmqp-01",
+        "src": "/assets/img/gallery/mgmqp-01.webp",
+        "thumb": "/assets/img/gallery/mgmqp-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "5 Whys Root Cause Kit cover showing the three-path worksheet, printable form, and training deck previews."
+      },
+      {
+        "id": "mgmqp-02",
+        "src": "/assets/img/gallery/mgmqp-02.webp",
+        "thumb": "/assets/img/gallery/mgmqp-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "5 Whys worksheet with occurrence, detection, and system paths, root cause statements, verification questions, and sign-off."
+      },
+      {
+        "id": "mgmqp-03",
+        "src": "/assets/img/gallery/mgmqp-03.webp",
+        "thumb": "/assets/img/gallery/mgmqp-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Action Tracker listing containment, corrective, and preventive actions with owners, due dates, status, and timing."
+      },
+      {
+        "id": "mgmqp-04",
+        "src": "/assets/img/gallery/mgmqp-04.webp",
+        "thumb": "/assets/img/gallery/mgmqp-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Completed and blank printable 5 Whys forms above three slides from the training deck."
+      },
+      {
+        "id": "mgmqp-05",
+        "src": "/assets/img/gallery/mgmqp-05.webp",
+        "thumb": "/assets/img/gallery/mgmqp-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the six kit files, including the workbook, printable forms, training deck, and how-to guide."
+      },
+      {
+        "id": "mgmqp-06",
+        "src": "/assets/img/gallery/mgmqp-06.webp",
+        "thumb": "/assets/img/gallery/mgmqp-06-thumb.webp",
+        "width": 1400,
+        "height": 1050,
+        "alt": "Unedited LibreOffice screenshot of the 5 Whys worksheet with three paths, root cause statements, and the action summary."
+      }
+    ]
+  },
+  {
+    "id": "blsdxw",
+    "images": [
+      {
+        "id": "blsdxw-01",
+        "src": "/assets/img/gallery/blsdxw-01.webp",
+        "thumb": "/assets/img/gallery/blsdxw-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "A3 Problem Solving System cover showing 10-step progress, a Pareto chart, a target condition chart, and countermeasure actions."
+      },
+      {
+        "id": "blsdxw-02",
+        "src": "/assets/img/gallery/blsdxw-02.webp",
+        "thumb": "/assets/img/gallery/blsdxw-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "A3 executive dashboard with progress tiles, Pareto defect drivers, a target glidepath, 6M cause counts, and RAIL actions."
+      },
+      {
+        "id": "blsdxw-03",
+        "src": "/assets/img/gallery/blsdxw-03.webp",
+        "thumb": "/assets/img/gallery/blsdxw-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Auto-filled 6M fishbone diagram with confirmed, potential, and ruled-out causes and the problem statement at the head."
+      },
+      {
+        "id": "blsdxw-04",
+        "src": "/assets/img/gallery/blsdxw-04.webp",
+        "thumb": "/assets/img/gallery/blsdxw-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Auto-filled one-page A3 report covering the problem, current condition, root causes, target, countermeasures, and sign-off lines."
+      },
+      {
+        "id": "blsdxw-05",
+        "src": "/assets/img/gallery/blsdxw-05.webp",
+        "thumb": "/assets/img/gallery/blsdxw-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "24-cause 6M matrix with verification status, above three 5 Whys chains for occurrence, escape, and systemic causes."
+      },
+      {
+        "id": "blsdxw-06",
+        "src": "/assets/img/gallery/blsdxw-06.webp",
+        "thumb": "/assets/img/gallery/blsdxw-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK A3 workbooks, the how-to guide, and the workbook tabs."
+      },
+      {
+        "id": "blsdxw-07",
+        "src": "/assets/img/gallery/blsdxw-07.webp",
+        "thumb": "/assets/img/gallery/blsdxw-07-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited A3 dashboard screenshot showing Pareto drivers, the target condition chart, 6M cause counts, and RAIL actions."
       }
     ]
   },
@@ -2190,6 +2410,112 @@
         "width": 1400,
         "height": 781,
         "alt": "Process quality charts showing PPM, histogram, and capability figures."
+      }
+    ]
+  },
+  {
+    "id": "kanqk",
+    "images": [
+      {
+        "id": "kanqk-01",
+        "src": "/assets/img/gallery/kanqk-01.webp",
+        "thumb": "/assets/img/gallery/kanqk-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Line of Balance and WIP Tracker cover showing promised quantity, completed units, active WIP, and a line of balance chart."
+      },
+      {
+        "id": "kanqk-02",
+        "src": "/assets/img/gallery/kanqk-02.webp",
+        "thumb": "/assets/img/gallery/kanqk-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Line of balance dashboard with KPI tiles, LOB target versus actual completed, a 12-week WIP balance chart, and an operation status table."
+      },
+      {
+        "id": "kanqk-03",
+        "src": "/assets/img/gallery/kanqk-03.webp",
+        "thumb": "/assets/img/gallery/kanqk-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Operations and LOB sheet with lead times and status, above a weekly balance of promised and contract quantities."
+      },
+      {
+        "id": "kanqk-04",
+        "src": "/assets/img/gallery/kanqk-04.webp",
+        "thumb": "/assets/img/gallery/kanqk-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Lot and WIP Tracker listing production lots, yield, current operation, projected finish, days past due, and risk flags."
+      },
+      {
+        "id": "kanqk-05",
+        "src": "/assets/img/gallery/kanqk-05.webp",
+        "thumb": "/assets/img/gallery/kanqk-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK line of balance workbooks, the how-to guide, and the six workbook tabs."
+      },
+      {
+        "id": "kanqk-06",
+        "src": "/assets/img/gallery/kanqk-06.webp",
+        "thumb": "/assets/img/gallery/kanqk-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited dashboard screenshot of line of balance charts and the operation-by-operation WIP status table for fictional demo data."
+      }
+    ]
+  },
+  {
+    "id": "pmigbh",
+    "images": [
+      {
+        "id": "pmigbh-01",
+        "src": "/assets/img/gallery/pmigbh-01.webp",
+        "thumb": "/assets/img/gallery/pmigbh-01-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Team KPI and OKR Dashboard cover showing 56.4% overall progress, team progress bars, and a status breakdown."
+      },
+      {
+        "id": "pmigbh-02",
+        "src": "/assets/img/gallery/pmigbh-02.webp",
+        "thumb": "/assets/img/gallery/pmigbh-02-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Team KPI dashboard with progress tiles, progress by team, a status breakdown chart, and a goals and sub-goals rollup."
+      },
+      {
+        "id": "pmigbh-03",
+        "src": "/assets/img/gallery/pmigbh-03.webp",
+        "thumb": "/assets/img/gallery/pmigbh-03-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Goals and Sub-Goals sheet listing teams, owners, start, target, current values, achieved percent, and status."
+      },
+      {
+        "id": "pmigbh-04",
+        "src": "/assets/img/gallery/pmigbh-04.webp",
+        "thumb": "/assets/img/gallery/pmigbh-04-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Team and Owner View summarizing progress, status counts, and overdue items by team and by accountable owner."
+      },
+      {
+        "id": "pmigbh-05",
+        "src": "/assets/img/gallery/pmigbh-05.webp",
+        "thumb": "/assets/img/gallery/pmigbh-05-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "What's included panel listing the DEMO and BLANK KPI workbooks, the how-to guide, and the six workbook tabs."
+      },
+      {
+        "id": "pmigbh-06",
+        "src": "/assets/img/gallery/pmigbh-06.webp",
+        "thumb": "/assets/img/gallery/pmigbh-06-thumb.webp",
+        "width": 1400,
+        "height": 1120,
+        "alt": "Unedited dashboard screenshot showing overall progress, team progress, status breakdown, and the goal rollup for fictional demo data."
       }
     ]
   },
