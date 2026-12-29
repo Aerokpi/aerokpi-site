@@ -2,6 +2,7 @@
 """Confirm generated catalog pages match data/catalog-source.json."""
 from __future__ import annotations
 
+import html as html_lib
 import json
 import re
 import urllib.request
@@ -26,6 +27,10 @@ def fetch(path: str) -> str:
         if resp.status != 200:
             raise SystemExit(f"{path} status {resp.status}")
         return resp.read().decode("utf-8", "replace")
+
+
+def html_escape(value: str) -> str:
+    return html_lib.escape(value, quote=True)
 
 
 def price_label(price: float) -> str:
@@ -68,7 +73,6 @@ def main() -> None:
             item["long_url"],
             price_label(item["live_price"]),
             f"https://aerokpi.com/products/{product['slug']}/",
-            product["image"],
             f"/assets/img/products/{item['id']}-og.jpg",
         ]:
             if needle not in page and needle.replace("https://aerokpi.com", "") not in page:
@@ -110,6 +114,43 @@ def main() -> None:
     ]:
         fetch(path)
 
+    gallery = json.loads((ROOT / "data" / "gallery.json").read_text())
+    source_gallery = json.loads((ROOT / "data" / "gallery-source.json").read_text())
+    if len(gallery) != 67 or len(source_gallery) != 67:
+        errors.append("gallery product count")
+    gallery_by_id = {item["id"]: item["images"] for item in gallery}
+    source_by_id = {item["id"]: item["images"] for item in source_gallery}
+    image_total = 0
+    for item in SOURCE:
+        product = by_id[item["id"]]
+        images = gallery_by_id.get(item["id"], [])
+        expected = source_by_id.get(item["id"], [])
+        if len(images) != len(expected):
+            errors.append(f"gallery count {item['id']}")
+        page = fetch(f"/products/{product['slug']}/")
+        for image, src_item in zip(images, expected):
+            image_total += 1
+            stem = Path(src_item["file"]).name.replace(".jpg", "")
+            if image["id"] != stem:
+                errors.append(f"gallery order {item['id']} {stem}")
+            if image["src"] not in page:
+                errors.append(f"{product['slug']} missing {image['src']}")
+            if len(images) > 1 and image["thumb"] not in page:
+                errors.append(f"{product['slug']} missing {image['thumb']}")
+            for asset in (image["src"], image["thumb"]):
+                try:
+                    fetch(asset)
+                except Exception as exc:
+                    errors.append(f"gallery image {asset}: {exc}")
+            if image["alt"] not in page and html_escape(image["alt"]) not in page:
+                errors.append(f"{product['slug']} missing alt for {stem}")
+        if len(images) == 1 and ("gallery-thumbs" in page or "gallery-controls" in page):
+            errors.append(f"{product['slug']} single image has gallery controls")
+        if len(images) > 1 and "gallery-thumbs" not in page:
+            errors.append(f"{product['slug']} missing thumbnails")
+    if image_total != 227:
+        errors.append(f"gallery image total {image_total}")
+
     sitemap = (ROOT / "sitemap.xml").read_text()
     for product in PRODUCTS:
         loc = f"https://aerokpi.com/products/{product['slug']}/"
@@ -121,7 +162,7 @@ def main() -> None:
         for err in errors:
             print(" -", err)
         raise SystemExit(1)
-    print("PASS 67 products, pages, images, buy links, sitemap, and core pages")
+    print("PASS 67 products, pages, images, buy links, sitemap, galleries, and core pages")
 
 
 if __name__ == "__main__":
